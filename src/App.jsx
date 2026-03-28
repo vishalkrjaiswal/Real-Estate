@@ -1,21 +1,24 @@
 import React from "react";
+import { BrowserRouter as Router, Routes, Route, Link, useNavigate } from "react-router-dom";
 import Header from "./components/Header";
-import realState from "./assets/Real State.jpg";
+import HomePage from "./pages/HomePage";
+import PropertyBuy from "./pages/PropertyBuy";
+import Footer from "./components/Footer";
 
 function App() {
   return (
-    <div className="flex flex-col h-screen">
-      <Header />
-      <section
-        className="flex-1 w-full bg-cover bg-center flex items-center justify-center"
-        style={{ backgroundImage: `url(${realState})` }}
-      >
-        <h1 className="text-black text-4xl font-bold">
-          Welcome to Provident
-        </h1>
-      </section>
-
-    </div>
+    <Router>
+      <div className="flex flex-col min-h-screen">
+        <Header />
+        <main className="flex-1">
+          <Routes>
+            <Route path="/" element={<HomePage />} />
+            <Route path="/buy" element={<PropertyBuy />} />
+          </Routes>
+        </main>
+        <Footer />
+      </div>
+    </Router>
   );
 }
 
