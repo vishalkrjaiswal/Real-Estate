@@ -138,8 +138,6 @@ function HomePage() {
         <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/50 to-black/70" />
 
         <div className="relative z-10 text-center px-4 max-w-4xl mx-auto pt-20">
-
-
           <h1 className="text-4xl md:text-6xl font-bold text-white mb-6 leading-tight tracking-tight">
             Find Your Dream
             <span className="block text-blue-300 drop-shadow-lg">Property in India</span>
